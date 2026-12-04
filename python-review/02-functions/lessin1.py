@@ -55,3 +55,16 @@ greet("Kalkidan", "Good morning")
 # Output:Welcome, Kalkidan
 # Good morning, Kalkidan
 # If you don't provide message, Python uses "Welcome".
+
+#D. *args
+#Sometimes we don't know how many positional arguments will be provided.
+def calculate_total(*numbers):
+    total = sum(numbers)
+    print(total)
+
+calculate_total(10, 20)
+calculate_total(10, 20, 30, 40)
+# Inside the function, numbers is a tuple.
+      # Output:
+      # 30
+      # 100
