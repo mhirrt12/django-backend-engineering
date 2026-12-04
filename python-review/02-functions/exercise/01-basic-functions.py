@@ -70,11 +70,11 @@ def calculate_order(name,*price ,**information):
     }
     return user_info
     
-calculate_order(
+print(calculate_order(
     "Kalkidan",
     100,
     200,
     50,
     city="Debre Berhan",
     payment="Cash"
-)
+))
