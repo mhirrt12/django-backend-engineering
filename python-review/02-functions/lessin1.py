@@ -4,3 +4,5 @@ def say_hello():
     print("Hello, welcome to Python!")
 #To execute it, we must call it:
 say_hello()
+#OutPut
+#Hello, welcome to Python!
