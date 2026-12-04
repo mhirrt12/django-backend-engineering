@@ -31,3 +31,31 @@ def calculate_average(*args):
     return sum(args) / len(args)    
 calculate_average_result = calculate_average(80, 90, 70)
 print(calculate_average_result)
+
+# Exercise 3 – Intermediate
+# Create a function called create_user.
+
+# Requirements:
+# - Accept name and email.
+# - Accept age with a default value of 18.
+# - Return a dictionary containing all three values.
+# Example:
+#     create_user(
+#     name="Abebe",
+#     email="abebe@gmail.com"
+# )
+#     Expected result:
+#         {
+#     "name": "Abebe",
+#     "email": "abebe@gmail.com",
+#     "age": 18
+# }
+def create_user(username, email, age=18):
+    user = {
+        "username": username,
+        "email": email,
+        "age": age
+    }
+    return user 
+crate_user_result = create_user("kalkidan", "kale@gmail.com")
+print(crate_user_result)
