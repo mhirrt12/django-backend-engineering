@@ -34,3 +34,12 @@ student_info("Kalkidan", 21)
 # What happens if we reverse the arguments?
 student_info(21, "Kalkidan")
 # Python assigns values according to position, not their meaning.
+
+#B. Keyword arguments
+#Instead of depending on position, we specify parameter names.
+def student_info(name, age):
+    print(name)
+    print(age)
+
+student_info(age=21, name="Kalkidan")
+#Even though we changed the order, the result is correct.
