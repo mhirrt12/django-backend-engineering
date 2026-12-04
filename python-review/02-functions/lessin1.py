@@ -86,3 +86,24 @@ display_user(
 #     'department': 'Software Engineering'
 # }
 #Inside the function, details is a dictionary.
+
+#4. A function can return multiple values
+def calculate(a, b):
+    total = a + b
+    difference = a - b
+
+    return total, difference
+
+
+result = calculate(20, 10)
+
+print(result)
+#OutPut(30, 10)
+# Python actually returns a tuple.
+# You can unpack it:
+total, difference = calculate(20, 10)
+print(total)
+print(difference)
+# Output:
+# 30
+# 10
