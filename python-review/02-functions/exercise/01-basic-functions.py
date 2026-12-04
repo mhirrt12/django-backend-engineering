@@ -59,3 +59,12 @@ def create_user(username, email, age=18):
     return user 
 crate_user_result = create_user("kalkidan", "kale@gmail.com")
 print(crate_user_result)
+
+
+def calculate_order(name,*price ,**information):
+    total_price=sum(price)
+    user_info={
+        "userName":name,
+        "TotalPrice":total_price,
+        "additionalInformation":information
+    }
