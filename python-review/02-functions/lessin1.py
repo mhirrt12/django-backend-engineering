@@ -1,13 +1,13 @@
-# How do we create a function?
-# Python uses the def keyword to define a function.
+#1,How do we create a function?
+   # Python uses the def keyword to define a function.
 def say_hello():
     print("Hello, welcome to Python!")
-#To execute it, we must call it:
+   #To execute it, we must call it:
 say_hello()
-#OutPut
-#Hello, welcome to Python!
+   #OutPut
+   #Hello, welcome to Python!
 
-# Parameters vs Arguments
+# 2.Parameters vs Arguments
      # Parameter: A variable declared in the function definition.
 
      # Argument: The actual value passed when calling the function.
@@ -18,3 +18,7 @@ greet("Kalkidan")
 
 # - name is a parameter.
 # - "Kalkidan" is an argument.
+
+# 3. Different types of function arguments
+# A. Positional arguments
+# Values are assigned according to their positions.
