@@ -68,3 +68,21 @@ calculate_total(10, 20, 30, 40)
       # Output:
       # 30
       # 100
+      
+#E. **kwargs
+# What if we want to accept multiple keyword arguments?
+def display_user(**details):
+    print(details)
+
+display_user(
+    name="Kalkidan",
+    age=21,
+    department="Software Engineering"
+)
+#output:
+# {
+#     'name': 'Kalkidan',
+#     'age': 21,
+#     'department': 'Software Engineering'
+# }
+#Inside the function, details is a dictionary.
