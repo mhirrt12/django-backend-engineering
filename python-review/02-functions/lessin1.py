@@ -6,3 +6,15 @@ def say_hello():
 say_hello()
 #OutPut
 #Hello, welcome to Python!
+
+# Parameters vs Arguments
+     # Parameter: A variable declared in the function definition.
+
+     # Argument: The actual value passed when calling the function.
+def greet(name):
+    print(f"Hello {name}")
+
+greet("Kalkidan")
+
+# - name is a parameter.
+# - "Kalkidan" is an argument.
