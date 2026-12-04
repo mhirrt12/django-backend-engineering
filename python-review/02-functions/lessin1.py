@@ -50,3 +50,8 @@ def greet(name, message="Welcome"):
 
 greet("Kalkidan")
 greet("Kalkidan", "Good morning")
+
+
+# Output:Welcome, Kalkidan
+# Good morning, Kalkidan
+# If you don't provide message, Python uses "Welcome".
