@@ -68,6 +68,7 @@ def calculate_order(name,*price ,**information):
         "TotalPrice":total_price,
         "additionalInformation":information
     }
+    return user_info
     
 calculate_order(
     "Kalkidan",
