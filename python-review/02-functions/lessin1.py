@@ -21,4 +21,16 @@ greet("Kalkidan")
 
 # 3. Different types of function arguments
 # A. Positional arguments
-# Values are assigned according to their positions.
+    # Values are assigned according to their positions.
+def student_info(name, age):
+    print(name)
+    print(age)
+
+student_info("Kalkidan", 21)
+
+# Output:
+#     Kalkidan
+#      21
+# What happens if we reverse the arguments?
+student_info(21, "Kalkidan")
+# Python assigns values according to position, not their meaning.
