@@ -68,3 +68,12 @@ def calculate_order(name,*price ,**information):
         "TotalPrice":total_price,
         "additionalInformation":information
     }
+    
+calculate_order(
+    "Kalkidan",
+    100,
+    200,
+    50,
+    city="Debre Berhan",
+    payment="Cash"
+)
