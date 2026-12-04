@@ -43,3 +43,10 @@ def student_info(name, age):
 
 student_info(age=21, name="Kalkidan")
 #Even though we changed the order, the result is correct.
+# C. Default arguments
+# A parameter can have a default value.
+def greet(name, message="Welcome"):
+    print(f"{message}, {name}")
+
+greet("Kalkidan")
+greet("Kalkidan", "Good morning")
