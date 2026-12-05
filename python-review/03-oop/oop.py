@@ -261,3 +261,23 @@ for person in people:
     
 #All three objects have a method called work(), but each behaves differently.
 # Backend connection: Different classes can implement the same method interface while providing different behavior.
+
+# 4. Abstraction
+     #Abstraction means hiding implementation details and exposing only the essential interface.
+     #Python supports abstraction through abstract classes.
+from abc import ABC, abstractmethod
+class Payment(ABC):
+
+    @abstractmethod
+    def pay(self, amount):
+        pass
+class CashPayment(Payment):
+
+    def pay(self, amount):
+        return f"Paid {amount} using cash"
+class MobilePayment(Payment):
+
+    def pay(self, amount):
+        return f"Paid {amount} using mobile money"
+payment = CashPayment()
+print(payment.pay(500))
