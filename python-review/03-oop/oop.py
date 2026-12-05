@@ -281,3 +281,4 @@ class MobilePayment(Payment):
         return f"Paid {amount} using mobile money"
 payment = CashPayment()
 print(payment.pay(500))
+#Backend connection: Abstraction helps us design consistent interfaces without exposing every implementation detail.
