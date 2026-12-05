@@ -88,3 +88,19 @@ student2 = Student("Abebe")
 
 print(student1.name)
 print(student2.name)
+
+    #Class attributes
+    #These belong to the class and are shared by instances unless overridden.
+    
+class Student:
+
+    university = "Debre Berhan University"
+
+    def __init__(self, name):
+        self.name = name
+
+student1 = Student("Kalkidan")
+student2 = Student("Abebe")
+
+print(student1.university)
+print(student2.university)
