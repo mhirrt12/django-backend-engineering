@@ -123,3 +123,21 @@ class Student:
 student = Student("Kalkidan")
 
 print(student.introduce())
+
+# B. Class methods
+# Operate on the class itself.
+
+# They use @classmethod and cls.
+
+class Student:
+
+    university = "DBU"
+
+    @classmethod
+    def change_university(cls, new_name):
+        cls.university = new_name
+
+
+Student.change_university("Addis Ababa University")
+
+print(Student.university)
