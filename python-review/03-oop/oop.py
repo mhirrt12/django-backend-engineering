@@ -25,3 +25,10 @@ class Student:
 # class is the Python keyword for defining a class.
 # Student is the class name.
 # pass means do nothing for now.
+
+#let's create objects:
+student1 = Student()
+student2 = Student()
+
+print(student1)
+print(student2)
