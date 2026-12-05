@@ -151,3 +151,29 @@ class Student:
     def is_adult(age):
         return age >= 18
 print(Student.is_adult(21))
+
+
+
+#Part 3 – The Four Pillars of OOP
+  # 1.Encapsulation
+#Encapsulation means keeping data and the methods that operate on that data together, while controlling how that data is accessed or modified.
+
+class BankAccount:
+
+    def __init__(self, owner, balance):
+        self.owner = owner
+        self.__balance = balance
+
+    def deposit(self, amount):
+        if amount > 0:
+            self.__balance += amount
+
+    def get_balance(self):
+        return self.__balance
+
+
+account = BankAccount("Kalkidan", 1000)
+
+account.deposit(500)
+
+print(account.get_balance())
