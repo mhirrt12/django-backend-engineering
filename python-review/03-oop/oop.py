@@ -229,3 +229,35 @@ print(student.department)
 
 # super().__init__(name) calls the parent class initializer.
 # Backend connection: Django uses inheritance extensively, including class-based views and custom model classes.
+
+# 3.Polymorphism
+# Polymorphism means one interface, different implementations.
+class Student:
+
+    def work(self):
+        return "Student is studying"
+
+
+class Teacher:
+
+    def work(self):
+        return "Teacher is teaching"
+
+
+class Administrator:
+
+    def work(self):
+        return "Administrator is managing"
+
+
+people = [
+    Student(),
+    Teacher(),
+    Administrator()
+]
+
+for person in people:
+    print(person.work())
+    
+#All three objects have a method called work(), but each behaves differently.
+# Backend connection: Different classes can implement the same method interface while providing different behavior.
