@@ -104,3 +104,22 @@ student2 = Student("Abebe")
 
 print(student1.university)
 print(student2.university)
+
+# 7. Types of methods
+# Python classes commonly use three method types.
+    
+   # A.instance methods
+   # Operate on an individual object.
+
+class Student:
+
+    def __init__(self, name):
+        self.name = name
+
+    def introduce(self):
+        return f"My name is {self.name}"
+
+
+student = Student("Kalkidan")
+
+print(student.introduce())
