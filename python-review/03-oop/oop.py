@@ -72,3 +72,19 @@ print(student1.age)
 # Output:
 #     Kalkidan
 #      21
+
+#6. Instance attributes vs Class attributes
+     #Instance attributes
+     #These belong to individual objects.
+
+class Student:
+
+    def __init__(self, name):
+        self.name = name
+
+
+student1 = Student("Kalkidan")
+student2 = Student("Abebe")
+
+print(student1.name)
+print(student2.name)
