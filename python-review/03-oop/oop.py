@@ -16,3 +16,12 @@
 #       Class: A blueprint or template used to create objects.
 
 #       Object: An actual instance created from a class.
+
+#3. Creating your first Python class
+class Student:
+    pass
+
+
+# class is the Python keyword for defining a class.
+# Student is the class name.
+# pass means do nothing for now.
