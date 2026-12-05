@@ -7,3 +7,7 @@
 #      5. Understand the four pillars of OOP.
 #      6. Apply OOP to a realistic backend example.
 # 1. What is Object-Oriented Programming?
+# Object-Oriented Programming (OOP) is a programming approach that organizes code around objects rather than only functions.
+# An object combines:
+# - Data (attributes).
+# - Behavior (methods).
