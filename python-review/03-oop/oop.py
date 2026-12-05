@@ -50,3 +50,25 @@ student1 = Student()
 student1.display_info()
 #out put 
     #I am a student
+    
+    
+
+
+# 5. Understanding __init__()
+# A constructor initializes an object when it is created.
+
+# In Python, __init__() is the initializer method automatically called after an object is created.
+# class Student:
+
+def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+student1 = Student("Kalkidan", 21)
+
+print(student1.name)
+print(student1.age)
+
+# Output:
+#     Kalkidan
+#      21
