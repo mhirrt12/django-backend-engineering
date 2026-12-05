@@ -1,0 +1,9 @@
+# Object-Oriented Programming (OOP)
+# By the end of this lesson, you should be able to:
+#      1. Explain what OOP is and why developers use it.
+#      2. Create classes and objects.
+#      3. Understand constructors and attributes.
+#      4. Work with instance and class methods.
+#      5. Understand the four pillars of OOP.
+#      6. Apply OOP to a realistic backend example.
+# 1. What is Object-Oriented Programming?
