@@ -141,3 +141,13 @@ class Student:
 Student.change_university("Addis Ababa University")
 
 print(Student.university)
+
+# C. Static methods
+#A static method is a utility function placed inside a class. It does not automatically receive self or cls.
+
+class Student:
+
+    @staticmethod
+    def is_adult(age):
+        return age >= 18
+print(Student.is_adult(21))
