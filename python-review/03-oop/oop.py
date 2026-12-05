@@ -210,3 +210,19 @@ print(student.study())
 
 print(teacher.introduce())
 print(teacher.teach())
+
+
+# Understanding super()
+# Sometimes a child class needs to extend the parent's initialization.
+class Person:
+
+    def __init__(self, name):
+        self.name = name
+class Student(Person):
+
+    def __init__(self, name, department):
+        super().__init__(name)
+        self.department = department
+student = Student("Kalkidan", "Software Engineering")
+print(student.name)
+print(student.department)
