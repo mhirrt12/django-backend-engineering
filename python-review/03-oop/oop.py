@@ -178,7 +178,7 @@ account.deposit(500)
 
 print(account.get_balance())
 
-# 9. Inheritance
+# 2. Inheritance
 # Inheritance allows one class to reuse and extend the behavior of another class.
 class Person:
 
@@ -226,3 +226,6 @@ class Student(Person):
 student = Student("Kalkidan", "Software Engineering")
 print(student.name)
 print(student.department)
+
+# super().__init__(name) calls the parent class initializer.
+# Backend connection: Django uses inheritance extensively, including class-based views and custom model classes.
