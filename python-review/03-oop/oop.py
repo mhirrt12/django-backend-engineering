@@ -32,3 +32,21 @@ student2 = Student()
 
 print(student1)
 print(student2)
+
+
+# 4. Attributes and Methods
+# A class contains attributes and methods.
+
+# Attributes represent data about an object.
+
+# Methods represent actions an object can perform.
+
+class Student:
+
+    def display_info(self):
+        print("I am a student")
+
+student1 = Student()
+student1.display_info()
+#out put 
+    #I am a student
