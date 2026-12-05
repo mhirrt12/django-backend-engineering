@@ -177,3 +177,36 @@ account = BankAccount("Kalkidan", 1000)
 account.deposit(500)
 
 print(account.get_balance())
+
+# 9. Inheritance
+# Inheritance allows one class to reuse and extend the behavior of another class.
+class Person:
+
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def introduce(self):
+        return f"My name is {self.name}"
+
+
+class Student(Person):
+
+    def study(self):
+        return f"{self.name} is studying"
+
+
+class Teacher(Person):
+
+    def teach(self):
+        return f"{self.name} is teaching"
+
+
+student = Student("Kalkidan", 21)
+teacher = Teacher("Abebe", 35)
+
+print(student.introduce())
+print(student.study())
+
+print(teacher.introduce())
+print(teacher.teach())
