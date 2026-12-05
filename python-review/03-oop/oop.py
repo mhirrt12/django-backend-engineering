@@ -282,3 +282,31 @@ class MobilePayment(Payment):
 payment = CashPayment()
 print(payment.pay(500))
 #Backend connection: Abstraction helps us design consistent interfaces without exposing every implementation detail.
+# 5. Composition – An important additional concept
+# Composition means building a class using objects of other classes.
+class Student:
+
+    def __init__(self, name):
+        self.name = name
+
+
+class Department:
+
+    def __init__(self, name):
+        self.name = name
+        self.students = []
+
+    def add_student(self, student):
+        self.students.append(student)
+
+
+department = Department("Software Engineering")
+
+student1 = Student("Kalkidan")
+student2 = Student("Sara")
+
+department.add_student(student1)
+department.add_student(student2)
+
+for student in department.students:
+    print(student.name)
