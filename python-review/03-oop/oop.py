@@ -11,3 +11,8 @@
 # An object combines:
 # - Data (attributes).
 # - Behavior (methods).
+
+# 2. Class vs Object
+#       Class: A blueprint or template used to create objects.
+
+#       Object: An actual instance created from a class.
