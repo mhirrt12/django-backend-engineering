@@ -10,3 +10,23 @@ student1 = Student("kalidan",21,"sw");
 student2 = Student("sara",21,"sw");  
 print(student1.display_info());
 print(student2.display_info());
+
+
+
+class BankAccount:
+    def __init__(self, account_number, balance):
+        self.account_number = account_number
+        self.balance = balance
+
+    def deposit(self, amount):
+        if amount<0:
+            print("pls enter exact amount")
+        self.balance += amount
+        print(f"Deposited {amount}. New balance: {self.balance}")
+
+    def withdraw(self, amount):
+        if amount > self.balance:
+            print("Insufficient funds")
+        else:
+            self.balance -= amount
+            print(f"Withdrew {amount}. New balance: {self.balance}")
