@@ -30,3 +30,10 @@ class BankAccount:
         else:
             self.balance -= amount
             print(f"Withdrew {amount}. New balance: {self.balance}")
+    def get_balance(self):
+        return self.balance
+
+withdrawal_account = BankAccount("123456789", 1000)
+withdrawal_account.deposit(500)
+withdrawal_account.withdraw(200)   
+print(f"Current balance: {withdrawal_account.get_balance()}") 
