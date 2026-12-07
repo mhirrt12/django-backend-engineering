@@ -6,10 +6,11 @@ class Student:
     def display_info(self):
         print(f"my name is {self.name} and {self.age} years old {self.department} student");
         
-student1 = Student("kalidan",21,"sw");   
-student2 = Student("sara",21,"sw");  
-print(student1.display_info());
-print(student2.display_info());
+student1 = Student("kalidan",21,"sw").display_info();   
+student2 = Student("sara",21,"sw").display_info(); 
+ 
+print(student1);
+print(student2);
 
 
 
