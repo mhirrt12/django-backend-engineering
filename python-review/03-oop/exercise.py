@@ -38,3 +38,21 @@ withdrawal_account = BankAccount("123456789", 1000)
 withdrawal_account.deposit(500)
 withdrawal_account.withdraw(200)   
 print(f"Current balance: {withdrawal_account.get_balance()}") 
+
+
+class Person:
+    def __init__(self,name,age):
+        self.name=name;
+        self.age=age;
+
+
+class Student(Person):
+    def __init__(self,student_id):
+        super.__init__()
+        self.student_id=student_id;
+          
+class Teacher(Person):
+    def __init__(self,subject):
+      super.__init__()
+      self.subject= subject;
+      
