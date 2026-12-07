@@ -55,4 +55,17 @@ class Teacher(Person):
     def __init__(self,subject):
       super.__init__()
       self.subject= subject;
-      
+
+
+
+from abc import ABC, abstractmethod
+class Payment(ABC):
+    @abstractmethod
+    def pay(self, amount):
+        pass
+class CashPayment(Payment):
+    def pay(self, amount):
+        print(f"Paid {amount} in cash")
+class MobilePayment(Payment):
+    def pay(self, amount):
+        print(f"Paid {amount} using mobile payment")
